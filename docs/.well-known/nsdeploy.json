@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "group_buy_chain",
+      "front_man": "chain_assistant",
+      "aliases": [
+        "group_buy_chain",
+        "chain_assistant"
+      ],
+      "url": "group_buy_chain"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

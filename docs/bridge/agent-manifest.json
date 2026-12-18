@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "group_buy_chain"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}
